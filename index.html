@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Design System
+Style: diagonal split, equipment-room daylight. Yellow field cut on a slant against the real gear
+  Idea: anybody can photograph a closed door. This crew photographed the same switchboard with the covers off, so the visitor takes them off
+  Fonts: Unbounded / Hanken Grotesk
+  Color strategy: Committed. Yellow and green from their logo, grey-green from the switchboard paint
+  Palette (OKLCH): yellow oklch(0.88 0.18 97) | green oklch(0.42 0.1 157) | ink oklch(0.2 0.03 160) | cabinet oklch(0.9 0.014 160) | paper oklch(0.975 0.006 150)
+  Centerpiece: slanted cover-remover over two of their own photos, aligned bolt to bolt
+  Motion: one move, the covers slide partway open on load
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reach Electric LLC | Electrical Contractor · Richland, WA</title>
+<meta name="description" content="Residential, commercial and industrial electrical work from Richland, WA. Service and repairs, tenant improvements, new construction and design build. Call (509) 528-2880.">
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-reachelectric/">
+<meta property="og:title" content="Reach Electric LLC | Electrical Contractor · Richland, WA">
+<meta property="og:description" content="Go ahead, take the cover off. Electrical work for homes, businesses and plants across Eastern Washington and Eastern Oregon. Licensed, bonded and insured.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-reachelectric/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An Eaton switchboard with half its covers removed beside the words: Go ahead, take the cover off. Reach Electric, Richland WA">
+<meta property="og:site_name" content="Reach Electric LLC">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reach Electric LLC | Electrical Contractor · Richland, WA">
+<meta name="twitter:description" content="Go ahead, take the cover off. Electrical work for homes, businesses and plants across Eastern Washington and Eastern Oregon. Licensed, bonded and insured.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-reachelectric/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&amp;family=Unbounded:wght@500;700;800&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Reach Electric LLC", "url": "https://reachelectricllc.net/", "telephone": "+1-509-528-2880", "email": "admin@reachelectricllc.net", "address": {"@type": "PostalAddress", "addressLocality": "Richland", "addressRegion": "WA", "addressCountry": "US"}, "areaServed": ["Tri-Cities, WA", "Eastern Washington", "Eastern Oregon"], "openingHours": "Mo-Fr 08:00-17:00", "sameAs": ["https://www.facebook.com/1196526410208145"]}</script>
+<link rel="icon" href="assets/mark.webp">
+<style>
+:root{--y:oklch(0.88 0.18 97);--g:oklch(0.42 0.1 157);--ink:oklch(0.2 0.03 160);--cab:oklch(0.9 0.014 160);--pap:oklch(0.975 0.006 150);--mut:oklch(0.42 0.03 160);--pad:clamp(1.15rem,4.6vw,4.5rem);--d:'Unbounded',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 'Hanken Grotesk',sans-serif;color:var(--ink);background:var(--pap);-webkit-font-smoothing:antialiased}
+::selection{background:var(--g);color:var(--pap)}
+img{display:block;max-width:100%}a{color:inherit}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
+h1,h2,h3{font-family:var(--d);line-height:1.12;letter-spacing:-.03em;text-wrap:balance}
+h2{font-size:clamp(1.65rem,3.3vw,2.9rem);font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.5rem;background:var(--ink);color:var(--y);font-weight:700;text-decoration:none;border:0;border-radius:4px;font-family:inherit;font-size:1.05rem;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--g);color:var(--pap)}
+#nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:clamp(1rem,2vw,2rem);padding:.6rem var(--pad);background:var(--ink);color:var(--pap)}
+.brand{display:flex;align-items:center;gap:.7rem;min-height:52px;text-decoration:none;font:700 1.05rem/1 var(--d);letter-spacing:-.02em;margin-right:auto;white-space:nowrap}
+.brand img{width:66px;height:43px}
+.nav-links{display:flex;gap:clamp(1rem,2vw,1.8rem);list-style:none;padding:0;font-weight:500}
+.nav-links a{text-decoration:none;white-space:nowrap;display:flex;align-items:center;min-height:44px}
+.nav-links a:hover{color:var(--y)}
+.nav-links .only{display:none}
+.navcall{display:flex;align-items:center;gap:.5rem;min-height:44px;padding:0 1.1rem;background:var(--y);color:var(--ink);font-weight:700;border-radius:4px;text-decoration:none;white-space:nowrap}
+.navcall:hover{background:var(--pap)}
+.nav-toggle{display:none;width:48px;height:46px;background:none;border:2px solid currentColor;border-radius:4px;color:inherit;cursor:pointer;position:relative;z-index:2}
+.nav-toggle i{position:absolute;left:11px;right:11px;height:2px;background:currentColor;transition:transform .25s,top .25s}
+.nav-toggle i:first-child{top:16px}.nav-toggle i:last-child{top:25px}
+.open .nav-toggle i{top:20px}.open .nav-toggle i:first-child{transform:rotate(45deg)}.open .nav-toggle i:last-child{transform:rotate(-45deg)}
+
+.hero{position:relative;background:var(--y);display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);align-items:center;padding:clamp(1.6rem,3vw,2.6rem) var(--pad) clamp(2rem,3.4vw,3rem);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:var(--g);clip-path:polygon(76% 0,100% 0,100% 100%,52% 100%);z-index:-1}
+h1{font-size:clamp(2.15rem,4.7vw,4.5rem);font-weight:800;letter-spacing:-.04em}
+.hero p{max-width:33ch;font-size:1.2rem;line-height:1.5;margin:1.4rem 0 1.8rem}
+.acts{display:flex;flex-wrap:wrap;gap:.9rem 1.6rem;align-items:center}
+.tx{font-weight:700;text-underline-offset:5px;text-decoration-thickness:2px;display:inline-flex;align-items:center;min-height:44px}
+.gear{justify-self:end;width:min(100%,calc((100svh - 190px)*.856),660px);min-width:min(100%,420px)}
+.pic{position:relative;aspect-ratio:1325/1500;overflow:hidden;background:var(--cab);--x:50%;touch-action:pan-y;cursor:ew-resize;border-radius:3px;box-shadow:0 24px 50px oklch(0.2 0.03 160/.35)}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.pic .on{clip-path:polygon(calc(var(--x) + 11%) 0,130% 0,130% 100%,calc(var(--x) - 11%) 100%)}
+.edge{position:absolute;inset:0;background:var(--y);clip-path:polygon(calc(var(--x) + 10.5%) 0,calc(var(--x) + 11.5%) 0,calc(var(--x) - 10.5%) 100%,calc(var(--x) - 11.5%) 100%)}
+.knob{position:absolute;top:52%;left:var(--x);width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--y);display:grid;place-items:center;box-shadow:0 5px 14px oklch(0.2 0.03 160/.45)}
+.knob svg{width:30px}
+.pic input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+.pic:focus-within{outline:3px solid var(--ink);outline-offset:4px}
+.sw{display:grid;grid-template-columns:1fr 1fr;margin-top:.8rem;background:var(--ink);border-radius:4px;padding:4px}
+.sw button{min-height:44px;border:0;background:none;color:var(--pap);font:700 1rem 'Hanken Grotesk',sans-serif;border-radius:3px;cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--y);color:var(--ink)}
+
+.look{background:var(--ink);color:var(--pap);padding:clamp(2.2rem,4vw,3.4rem) var(--pad);display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,4rem);align-items:center}
+.look h2{font-size:clamp(1.35rem,2.3vw,2rem);color:var(--y)}
+.look p{max-width:52ch}
+
+.svc{padding:clamp(4rem,8vw,7.5rem) var(--pad) clamp(3.5rem,7vw,6rem)}
+.svc h2{max-width:19ch;margin-bottom:clamp(1.8rem,4vw,3.2rem)}
+.rows{list-style:none;padding:0;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr) 12.5rem;gap:.4rem 2.5rem;align-items:center;padding:1.3rem 0;border-bottom:1px solid oklch(0.2 0.03 160/.3)}
+.rows h3{font-size:clamp(1.15rem,2.2vw,1.85rem);font-weight:500}
+.rows p{color:var(--mut);max-width:42ch}
+.rows a{justify-self:end;font-weight:700;text-underline-offset:5px;min-height:44px;display:flex;align-items:center;white-space:nowrap}
+.rows a:hover{color:var(--g)}
+.where{margin-top:1.8rem;font-size:1.15rem;max-width:58ch}
+
+.jobs{background:linear-gradient(101deg,var(--cab) 0 64%,var(--g) 64.1%);padding:clamp(3.5rem,7vw,6.5rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr) minmax(0,1.1fr);gap:clamp(1.4rem,3.5vw,3.5rem);align-items:end}
+.jobs h2{align-self:start}
+.jobs .t p{margin-top:1.2rem;max-width:34ch}
+figure img{width:100%;height:auto;border-radius:3px;object-fit:cover}
+figcaption{margin-top:.8rem;font-weight:500;line-height:1.4}
+.f1 img{aspect-ratio:3/4;object-position:50% 90%}.f2 img{aspect-ratio:4/5}
+.f2{margin-top:-2rem;color:var(--pap)}
+
+.word{padding:clamp(4rem,8vw,7rem) var(--pad);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(2.5rem,6vw,6rem);align-items:start}
+blockquote{font:500 clamp(1.2rem,2.15vw,1.85rem)/1.42 var(--d);letter-spacing:-.03em}
+.lic{background:var(--y);border-radius:4px;padding:clamp(1.3rem,2.6vw,2.1rem)}
+.lic h2{font-size:1.45rem;margin-bottom:.8rem}
+.lic dl{margin:1.2rem 0 1rem}.lic dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.1rem 1rem;padding:.7rem 0;border-top:1px solid oklch(0.2 0.03 160/.45)}
+.lic dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.lic .ls{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+
+.con{background:var(--ink);color:var(--pap);padding:clamp(4rem,8vw,7rem) var(--pad);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2.5rem,6vw,6rem)}
+.big{display:inline-flex;align-items:center;min-height:56px;font:700 clamp(1.5rem,2.9vw,2.5rem)/1.1 var(--d);letter-spacing:-.04em;color:var(--y);text-decoration:none;margin:1.2rem 0 1.4rem;white-space:nowrap}
+.big:hover{text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:3px}
+.con dl div{display:grid;grid-template-columns:5.5rem 1fr;padding:.35rem 0;align-items:center}.con dt{color:oklch(0.8 0.03 150)}.con dd{margin:0}
+.con dd a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;overflow-wrap:anywhere}
+fieldset{border:0;padding:0;margin-bottom:1.3rem}legend,label.l{font-weight:700;margin-bottom:.5rem;display:block;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:46px;padding:0 1.05rem;border:1.5px solid oklch(0.62 0.05 155);border-radius:4px}
+.chips input:checked+span{background:var(--y);border-color:var(--y);color:var(--ink);font-weight:700}
+.chips input:focus-visible+span{outline:3px solid var(--pap);outline-offset:3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.con input[type=text],.con input[type=email],.con textarea{width:100%;min-height:50px;padding:.7rem .9rem;border:1.5px solid oklch(0.62 0.05 155);border-radius:4px;background:oklch(0.26 0.035 160);color:var(--pap);font:inherit}
+.con textarea{min-height:120px;resize:vertical;display:block}
+.con :focus-visible{outline-color:var(--y)}
+.fld{margin-bottom:1.1rem}
+.con .btn{background:var(--y);color:var(--ink)}.con .btn:hover{background:var(--pap)}
+.note{margin-top:1rem;font-weight:700;color:var(--y)}
+footer{background:var(--ink);color:oklch(0.82 0.02 150);padding:1.2rem var(--pad) 1.8rem;border-top:1px solid oklch(0.4 0.04 160);display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 2rem;align-items:center}
+.fn{display:flex;flex-wrap:wrap;gap:0 1.6rem}footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+
+@media(max-width:1000px){.jobs{grid-template-columns:1fr 1.15fr;background:linear-gradient(101deg,var(--cab) 0 48%,var(--g) 48.2%)}.jobs .t{grid-column:1/-1;background:none}.jobs .t{max-width:34rem}.jobs{background:linear-gradient(var(--cab) 0 15rem,transparent 15rem),linear-gradient(94deg,var(--cab) 0 47.500%,var(--g) 47.700%)}.f2{margin-top:0}
+.rows li{grid-template-columns:1fr auto}.rows p{grid-column:1;grid-row:2}.rows a{grid-row:1/3;grid-column:2}}
+@media(max-width:768px){
+.nav-toggle{display:block}#nav{gap:.7rem}.brand{font-size:.95rem;gap:.5rem}.brand img{width:56px;height:37px}
+.navcall span{display:none}.navcall{padding:0 .85rem}
+.nav-links{display:none;position:fixed;inset:0;z-index:1;background:var(--y);color:var(--ink);flex-direction:column;justify-content:center;gap:.3rem;padding:5rem var(--pad) 2rem;font:700 1.9rem/1.1 var(--d);letter-spacing:-.04em}
+.open .nav-links{display:flex}.nav-links a{min-height:62px}.nav-links a:hover{color:var(--g)}
+.nav-links .only{display:block;margin-top:1.6rem;font:500 1.05rem/1.5 'Hanken Grotesk',sans-serif;letter-spacing:0}
+.open .nav-toggle{color:var(--ink)}.open .brand,.open .navcall{visibility:hidden}
+.hero{grid-template-columns:1fr;gap:1.4rem;padding-top:1.5rem;padding-bottom:1.6rem}
+.hero::before{clip-path:polygon(0 62%,100% 44%,100% 100%,0 100%)}
+.hero p{font-size:1.1rem;margin:.9rem 0 1.1rem;max-width:36ch}.gear{width:100%;min-width:0;max-width:520px;justify-self:center}.pic{aspect-ratio:1/1.02}
+.acts .btn{flex:1 1 auto}
+.look,.word,.con{grid-template-columns:1fr}
+.two{grid-template-columns:1fr;gap:0}}
+@media(max-width:560px){.jobs{grid-template-columns:1fr;background:linear-gradient(170deg,var(--cab) 0 56%,var(--g) 56.1%)}.f1{width:78%}.f2{width:88%;justify-self:end}
+.rows li{padding:1.1rem 0;grid-template-columns:1fr}.rows a{grid-row:auto;grid-column:1;justify-self:start}.rows p{grid-row:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<nav id="nav" aria-label="Main">
+ <a class="brand" href="#top"><img src="assets/mark.webp" alt="" width="282" height="184">Reach Electric</a>
+ <ul class="nav-links"><li><a href="#services">Services</a></li><li><a href="#jobs">Our work</a></li><li><a href="#license">License</a></li><li><a href="#contact">Contact</a></li><li class="only">Monday to Friday, 8 to 5<br><a href="tel:+15095282880">(509) 528-2880</a></li></ul>
+ <a class="navcall" href="tel:+15095282880" aria-label="Call (509) 528-2880"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.6 1.7a12 12 0 0 0 5.9 5.9L16 13l5 2v4a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.200A2 2 0 0 1 5 3z"/></svg><span>(509) 528-2880</span></a>
+ <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</nav>
+<main id="top">
+<section class="hero">
+ <div><h1>Go ahead, take the cover off.</h1>
+ <p>Electrical work for homes, businesses and industrial sites, from Richland out across Eastern Washington and Eastern Oregon.</p>
+ <div class="acts"><a class="btn" href="tel:+15095282880">Call (509) 528-2880</a><a class="tx" href="#contact">Tell us the job</a></div></div>
+ <div class="gear">
+  <div class="pic" id="pic"><img src="assets/covers-off.webp" width="1325" height="1548" alt="The same switchboard with its covers off: breakers stacked in a column and heavy cables tied into one bundle"><img class="on" src="assets/covers-on.webp" width="1325" height="1548" alt="A grey-green Eaton switchboard with every cover in place"><div class="edge"></div><div class="knob" aria-hidden="true"><svg viewBox="0 0 30 20" fill="none" stroke="oklch(0.2 0.03 160)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3 2 10l7 7M21 3l7 7-7 7"/></svg></div>
+  <input id="rng" type="range" min="0" max="100" value="50" aria-label="Slide the covers off the switchboard"></div>
+  <div class="sw"><button type="button" data-v="100" aria-pressed="false">Covers off</button><button type="button" data-v="0" aria-pressed="false">Covers on</button></div>
+ </div>
+</section>
+<section class="look"><h2>Same switchboard, two photos.</h2><p>Most people only ever see the front of it. Behind the front, the cables are tied into one bundle and marked by color, and the breakers sit in one straight column. That is the part we want you to look at.</p></section>
+<section class="svc" id="services"><h2>Four kinds of work, for homes, businesses and industry.</h2>
+<ul class="rows">
+<li><h3>Service work and repairs</h3><p>Something quit working, keeps tripping or needs replacing.</p><a href="#contact" data-job="service or a repair">Ask about a repair</a></li>
+<li><h3>Tenant improvements</h3><p>The space is changing, so the wiring has to change with it.</p><a href="#contact" data-job="a tenant improvement">Ask about a space</a></li>
+<li><h3>New construction</h3><p>Wiring a building that is still going up.</p><a href="#contact" data-job="new construction">Ask about a build</a></li>
+<li><h3>Design build</h3><p>You know what you need. We work out the electrical design and put it in.</p><a href="#contact" data-job="design build">Ask about design build</a></li>
+</ul><p class="where">Based in Richland. We work in the Tri‑Cities and surrounding areas.</p></section>
+<section class="jobs" id="jobs"><div class="t"><h2>Mud one day, a sauna the next.</h2><p>Big gear in a shop is only part of the week. These two were in somebody’s yard.</p></div>
+<figure class="f1"><img src="assets/trench.webp" width="843" height="1500" loading="lazy" alt="Two runs of conduit in an open trench beside a house, ending at a round black tank"><figcaption>Conduit in the trench at a septic job.</figcaption></figure>
+<figure class="f2"><img src="assets/sauna.webp" width="1200" height="1600" loading="lazy" alt="A wood sauna at night, lit gold under the benches and red from the ceiling, with a heater on the wall"><figcaption>A sauna, with the lights on.</figcaption></figure></section>
+<section class="word" id="license"><blockquote>“Focusing on quality workmanship, clear communication throughout the project, and dependable execution from start to finish.”</blockquote>
+<div class="lic"><h2>Check us before you hire us.</h2><p>Reach Electric is licensed, bonded and insured. You can look up all three numbers.</p><dl><div><dt>Washington license</dt><dd>REACHEL744K1</dd></div><div><dt>Oregon CCB</dt><dd>263251</dd></div><div><dt>Oregon license</dt><dd>C2250</dd></div></dl><div class="ls"><a class="tx" href="https://secure.lni.wa.gov/verify/" rel="noopener">Look up in Washington</a><a class="tx" href="https://search.ccb.state.or.us/search/" rel="noopener">Look up in Oregon</a></div></div></section>
+<section class="con" id="contact"><div><h2>What needs power?</h2><a class="big" href="tel:+15095282880">(509) 528-2880</a>
+<dl><div><dt>Email</dt><dd><a href="mailto:admin@reachelectricllc.net">admin@reachelectricllc.net</a></dd></div><div><dt>Hours</dt><dd>Monday to Friday, 8:00 am to 5:00 pm</dd></div><div><dt>Based in</dt><dd>Richland, WA</dd></div><div><dt>Paying?</dt><dd><a href="https://reachelectricllc.net/">Online bill pay</a></dd></div></dl></div>
+<form data-preview="(509) 528-2880" novalidate>
+<fieldset><legend>Where is it?</legend><div class="chips"><label><input type="radio" name="place" value="my home" checked><span>Home</span></label><label><input type="radio" name="place" value="my business"><span>Business</span></label><label><input type="radio" name="place" value="an industrial site"><span>Industrial site</span></label></div></fieldset>
+<fieldset><legend>What kind of work?</legend><div class="chips"><label><input type="radio" name="job" value="service or a repair" checked><span>Repair</span></label><label><input type="radio" name="job" value="a tenant improvement"><span>Tenant improvement</span></label><label><input type="radio" name="job" value="new construction"><span>New construction</span></label><label><input type="radio" name="job" value="design build"><span>Design build</span></label></div></fieldset>
+<div class="two"><div class="fld"><label class="l" for="n">Name</label><input id="n" type="text" name="name" autocomplete="name"></div><div class="fld"><label class="l" for="e">Email</label><input id="e" type="email" name="email" autocomplete="email"></div></div>
+<div class="fld"><label class="l" for="m">Your message, started for you</label><textarea id="m" name="message"></textarea></div>
+<button class="btn">Send it to Reach</button><p class="note" role="status" hidden></p></form></section>
+</main>
+<footer><span>© 2026 Reach Electric LLC</span><nav class="fn" aria-label="Footer"><a href="#services">Services</a><a href="#jobs">Our work</a><a href="#license">License</a><a href="https://www.facebook.com/1196526410208145">Facebook</a></nav></footer>
+<script>
+(()=>{const n=document.getElementById('nav'),t=n.querySelector('.nav-toggle'),l=n.querySelector('.nav-links');
+const set=o=>{n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');document.documentElement.style.overflow=o?'hidden':''};
+t.addEventListener('click',()=>set(!n.classList.contains('open')));l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('open')){set(false);t.focus()}});
+matchMedia('(min-width:769px)').addEventListener('change',()=>set(false));
+const f=document.querySelector('form[data-preview]');if(f)f.addEventListener('submit',e=>{e.preventDefault();const o=f.querySelector('.note');o.hidden=false;o.textContent='This is a preview, so the form is not connected yet. Call '+f.dataset.preview+'.'})})();
+</script>
+<script>
+(()=>{const p=document.getElementById('pic'),r=document.getElementById('rng'),b=[...document.querySelectorAll('.sw button')];let raf;
+const put=v=>{p.style.setProperty('--x',(-14+v*1.28)+'%');b[0].setAttribute('aria-pressed',v<3);b[1].setAttribute('aria-pressed',v>97)};
+const go=(v,ms)=>{cancelAnimationFrame(raf);const a=+r.value;if(matchMedia('(prefers-reduced-motion:reduce)').matches){r.value=v;return put(v)}const t0=performance.now();const s=t=>{const k=Math.min(1,(t-t0)/ms),q=a+(v-a)*(1-Math.pow(1-k,4));r.value=q;put(q);if(k<1)raf=requestAnimationFrame(s)};raf=requestAnimationFrame(s)};
+r.addEventListener('input',()=>{cancelAnimationFrame(raf);put(+r.value)});b.forEach(x=>x.addEventListener('click',()=>go(+x.dataset.v,700)));
+put(50);if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.hidden){r.value=12;go(50,1300)}
+const f=document.forms[0],m=f.message;let mine=false;const w=()=>{if(!mine)m.value='Hi, I need help with '+f.job.value+' at '+f.place.value+'. '};m.addEventListener('input',()=>mine=true);f.addEventListener('change',e=>{if(e.target.type=='radio')w()});w();
+document.querySelectorAll('[data-job]').forEach(a=>a.addEventListener('click',()=>{f.job.value=a.dataset.job;w()}))})();
+</script>
+</body></html>
